@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="dashboard">
+    <div class="dashboard-header">
+        <h1>Welcome, {{ username }} 👋</h1>
+        <p class="subtitle">Your app is running. Start building from here.</p>
+    </div>
+
+    <div class="card-grid">
+        <div class="card">
+            <h2>✅ Auth</h2>
+            <p>Login and registration are working. Sessions are active.</p>
+        </div>
+        <div class="card">
+            <h2>🗄️ Database</h2>
+            <p>MySQL is connected. Add your tables to <code>schema.sql</code>.</p>
+        </div>
+        <div class="card">
+            <h2>🔌 API</h2>
+            <p>Test your first protected API route below.</p>
+            <button class="btn btn-outline" onclick="testApi()">Test /api/hello</button>
+            <pre id="api-result" class="code-output"></pre>
+        </div>
+        <div class="card">
+            <h2>🛠️ Next Steps</h2>
+            <ul>
+                <li>Add routes to <code>app.py</code></li>
+                <li>Add tables to <code>schema.sql</code></li>
+                <li>Build your UI in <code>templates/</code></li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}
